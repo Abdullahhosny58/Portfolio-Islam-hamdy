@@ -3,9 +3,9 @@ import { useTranslation } from 'react-i18next'
 import { Github, Linkedin, Twitter, Heart } from 'lucide-react'
 
 const socials = [
-  { icon: Github,   label: 'GitHub',   href: 'https://github.com/Abdullahhosny58' },
-  { icon: Linkedin, label: 'LinkedIn', href: 'https://linkedin.com' },
-  { icon: Twitter,  label: 'Twitter',  href: 'https://twitter.com' },
+  { icon: Github,   label: 'GitHub',   href: 'https://github.com/islamhamdy' },
+  { icon: Linkedin, label: 'LinkedIn', href: 'https://linkedin.com/in/islamhamdy' },
+  { icon: Twitter,  label: 'Twitter',  href: 'https://twitter.com/islamhamdy' },
 ]
 
 export function Footer() {
@@ -38,7 +38,7 @@ export function Footer() {
             backgroundClip: 'text',
           }}
         >
-          Abdullah Hosny
+          Islam Hamdy
         </motion.a>
 
         {/* Nav Links */}
@@ -98,17 +98,43 @@ export function Footer() {
         </div>
 
         {/* Copyright */}
-        <p style={{
-          fontSize: '12px',
-          color: 'var(--clr-text-3)',
+        <div style={{
           display: 'flex',
+          flexDirection: 'column',
           alignItems: 'center',
-          gap: '6px',
+          gap: '8px',
         }}>
-          {t('footer.made')}
-          <Heart size={11} style={{ color: '#f43f5e', fill: '#f43f5e' }} />
-          {t('footer.name')} — {year}
-        </p>
+          <p style={{
+            fontSize: '12px',
+            color: 'var(--clr-text-3)',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '6px',
+          }}>
+            {t('footer.made')}
+            <Heart size={11} style={{ color: '#f43f5e', fill: '#f43f5e' }} />
+            {t('footer.name')} — {year}
+          </p>
+          <p style={{
+            fontSize: '11px',
+            color: 'var(--clr-text-3)',
+          }}>
+            Portfolio template created by{' '}
+            <a href="https://github.com/Abdullahhosny58"
+               target="_blank"
+               rel="noopener noreferrer"
+               style={{
+                 color: 'var(--clr-accent-light)',
+                 textDecoration: 'none',
+                 transition: 'color var(--t-fast)',
+               }}
+               onMouseEnter={(e) => e.target.style.color = 'var(--clr-accent)'}
+               onMouseLeave={(e) => e.target.style.color = 'var(--clr-accent-light)'}
+            >
+              Abdullah Hosny
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
   )

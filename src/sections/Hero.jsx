@@ -5,9 +5,9 @@ import { ArrowDown, Download, ExternalLink, Github, Linkedin, Twitter, MapPin, Z
 import { Badge } from '../components/ui/Badge'
 
 const socialLinks = [
-  { icon: Github,   href: 'https://github.com/Abdullahhosny58', label: 'GitHub' },
-  { icon: Linkedin, href: 'https://linkedin.com',               label: 'LinkedIn' },
-  { icon: Twitter,  href: 'https://twitter.com',                label: 'Twitter' },
+  { icon: Github,   href: 'https://github.com/islamhamdy', label: 'GitHub' },
+  { icon: Linkedin, href: 'https://linkedin.com/in/islamhamdy', label: 'LinkedIn' },
+  { icon: Twitter,  href: 'https://twitter.com/islamhamdy',     label: 'Twitter' },
 ]
 
 function TypewriterText({ texts, speed = 90, pause = 2200 }) {

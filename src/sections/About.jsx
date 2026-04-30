@@ -5,8 +5,8 @@ import { SectionHeading } from '../components/ui/SectionHeading'
 import { staggerContainer, staggerItem } from '../animations/motionVariants'
 
 const techStack = [
-  'React.js', 'Next.js', 'TypeScript', 'Redux',
-  'Tailwind CSS', 'MUI', 'Framer Motion', 'REST APIs',
+  'Python', 'Django', 'FastAPI', 'PostgreSQL',
+  'MongoDB', 'Celery', 'Redis', 'Docker',
 ]
 
 function StatCard({ number, label, color = 'var(--clr-accent-light)' }) {

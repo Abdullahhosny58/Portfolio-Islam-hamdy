@@ -6,41 +6,41 @@
 
 /* ─── Design Tokens ─────────────────────────────── */
 :root {
-  /* Colors */
-  --clr-bg:           #050816;
-  --clr-bg-2:         #080d1c;
-  --clr-surface:      #0c1225;
-  --clr-surface-2:    #111827;
-  --clr-border:       rgba(255, 255, 255, 0.06);
-  --clr-border-2:     rgba(255, 255, 255, 0.10);
+  /* Colors: Tech Professional Dark Blue + Purple */
+  --clr-bg:           #0F1419;
+  --clr-bg-2:         #1A1F2E;
+  --clr-surface:      #252D42;
+  --clr-surface-2:    #2D3748;
+  --clr-border:       rgba(138, 150, 214, 0.1);
+  --clr-border-2:     rgba(138, 150, 214, 0.15);
 
-  /* Accent */
-  --clr-accent:       #6366f1;
-  --clr-accent-light: #818cf8;
-  --clr-accent-dark:  #4f46e5;
-  --clr-teal:         #14b8a6;
-  --clr-teal-light:   #2dd4bf;
-  --clr-violet:       #a78bfa;
+  /* Accent: Deep Blue + Purple */
+  --clr-accent:       #5B7FFF;
+  --clr-accent-light: #8A96D6;
+  --clr-accent-dark:  #3D5FDB;
+  --clr-teal:         #00D9FF;
+  --clr-teal-light:   #4DFFFF;
+  --clr-violet:       #9D84FF;
 
   /* Text */
-  --clr-text:         #f1f5f9;
-  --clr-text-2:       #94a3b8;
-  --clr-text-3:       #64748b;
+  --clr-text:         #E8F0FF;
+  --clr-text-2:       #A0AECA;
+  --clr-text-3:       #7A8BB8;
 
-  /* Gradients */
-  --grad-accent:      linear-gradient(135deg, #6366f1 0%, #8b5cf6 60%, #14b8a6 100%);
-  --grad-text:        linear-gradient(135deg, #e0e7ff 0%, #818cf8 50%, #2dd4bf 100%);
-  --grad-card:        linear-gradient(135deg, rgba(99,102,241,0.08) 0%, rgba(20,184,166,0.04) 100%);
-  --grad-hero-orb-1:  radial-gradient(ellipse at center, rgba(99,102,241,0.35) 0%, transparent 70%);
-  --grad-hero-orb-2:  radial-gradient(ellipse at center, rgba(20,184,166,0.25) 0%, transparent 70%);
-  --grad-hero-orb-3:  radial-gradient(ellipse at center, rgba(139,92,246,0.20) 0%, transparent 70%);
+  /* Gradients: Blue to Purple */
+  --grad-accent:      linear-gradient(135deg, #5B7FFF 0%, #9D84FF 60%, #00D9FF 100%);
+  --grad-text:        linear-gradient(135deg, #E8F0FF 0%, #8A96D6 50%, #4DFFFF 100%);
+  --grad-card:        linear-gradient(135deg, rgba(91, 127, 255, 0.08) 0%, rgba(0, 217, 255, 0.04) 100%);
+  --grad-hero-orb-1:  radial-gradient(ellipse at center, rgba(91, 127, 255, 0.35) 0%, transparent 70%);
+  --grad-hero-orb-2:  radial-gradient(ellipse at center, rgba(0, 217, 255, 0.25) 0%, transparent 70%);
+  --grad-hero-orb-3:  radial-gradient(ellipse at center, rgba(157, 132, 255, 0.20) 0%, transparent 70%);
 
   /* Shadows */
-  --shadow-sm:        0 2px 8px rgba(0, 0, 0, 0.3);
-  --shadow-md:        0 4px 24px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255,255,255,0.04);
-  --shadow-lg:        0 8px 48px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255,255,255,0.05);
-  --shadow-glow:      0 0 40px rgba(99, 102, 241, 0.18);
-  --shadow-glow-teal: 0 0 32px rgba(20, 184, 166, 0.18);
+  --shadow-sm:        0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md:        0 4px 24px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(138, 150, 214, 0.06);
+  --shadow-lg:        0 8px 48px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(138, 150, 214, 0.08);
+  --shadow-glow:      0 0 40px rgba(91, 127, 255, 0.2);
+  --shadow-glow-teal: 0 0 32px rgba(0, 217, 255, 0.2);
 
   /* Typography */
   --font-display:  'Sora', sans-serif;

@@ -9,31 +9,31 @@
   },
   "hero": {
     "greeting": "Hello, I'm",
-    "name": "Abdullah Hosny",
+    "name": "Islam Hamdy",
     "roles": [
-      "Frontend Developer",
-      "React.js Engineer",
-      "Next.js Specialist",
-      "UI Craftsman"
+      "Backend Python Developer",
+      "Django Specialist",
+      "FastAPI Engineer",
+      "Scalable Systems Architect"
     ],
-    "bio": "I build fast, accessible, and visually refined web experiences using React.js and Next.js.",
+    "bio": "I build robust, scalable backend systems using Python, Django, and FastAPI. Specialized in microservices, APIs, and cloud-native applications.",
     "cta_projects": "View Projects",
     "cta_cv": "Download CV",
     "scroll": "Scroll down",
     "location": "Based in Egypt",
-    "available": "Available for work"
+    "available": "Available for remote work"
   },
   "about": {
     "label": "About Me",
-    "title": "Crafting digital experiences with code",
-    "para1": "I'm Abdullah Hosny, a frontend developer with a passion for building polished, performant, and accessible web applications. I specialize in React.js and Next.js, turning complex ideas into elegant digital products.",
-    "para2": "With hands-on experience across e-commerce, dashboards, landing pages, and SaaS products, I bring both technical depth and design sensitivity to every project I work on.",
+    "title": "Building powerful backend systems",
+    "para1": "I'm Islam Hamdy, a Backend Python Developer with a passion for building scalable, maintainable, and high-performance systems. I specialize in Django, FastAPI, and microservices architecture, transforming business requirements into robust technical solutions.",
+    "para2": "With hands-on experience across e-commerce platforms, real-time analytics, microservices, and distributed systems, I bring both architectural depth and pragmatic problem-solving to every project.",
     "stats": {
-      "experience": "1+",
-      "experience_label": "Year of Experience",
+      "experience": "3+",
+      "experience_label": "Years of Experience",
       "projects": "17+",
       "projects_label": "Projects Delivered",
-      "tech": "10+",
+      "tech": "16+",
       "tech_label": "Technologies"
     },
     "stack": "Tech Stack"
@@ -41,26 +41,26 @@
   "skills": {
     "label": "Skills",
     "title": "Technologies I work with",
-    "subtitle": "A curated set of tools I use to build modern web applications.",
+    "subtitle": "A curated set of backend technologies and tools for building scalable systems.",
     "categories": {
       "all": "All",
-      "frontend": "Frontend",
+      "backend": "Backend",
       "frameworks": "Frameworks",
-      "tools": "Tools & DevOps",
-      "styling": "Styling"
+      "database": "Databases",
+      "devops": "DevOps & Cloud"
     }
   },
   "projects": {
     "label": "Projects",
     "title": "Selected Work",
-    "subtitle": "A collection of projects I've built — from full-stack apps to polished UIs.",
+    "subtitle": "A collection of backend projects I've built — from microservices to scalable APIs.",
     "filters": {
       "all": "All",
       "production": "Production",
-      "nextjs": "Next.js",
-      "react": "React",
-      "javascript": "JavaScript",
-      "html": "HTML & CSS"
+      "fastapi": "FastAPI",
+      "django": "Django",
+      "celery": "Celery",
+      "python": "Python"
     },
     "live": "Live",
     "code": "Code",
@@ -69,14 +69,14 @@
   "contact": {
     "label": "Contact",
     "title": "Let's work together",
-    "subtitle": "Have a project in mind? I'd love to hear about it.",
+    "subtitle": "Have a backend project in mind? I'd love to discuss it.",
     "info": {
       "email_label": "Email",
-      "email": "abdullahhhosny58@gmail.com",
+      "email": "islam@themok.company",
       "location_label": "Location",
       "location": "Egypt",
       "availability_label": "Availability",
-      "availability": "Open to opportunities"
+      "availability": "Open to new opportunities"
     },
     "form": {
       "name": "Your Name",
@@ -91,15 +91,16 @@
   "cv": {
     "label": "CV",
     "title": "Download My Resume",
-    "subtitle": "Get a full overview of my skills, experience and projects.",
+    "subtitle": "Get a full overview of my backend expertise, experience and projects.",
     "download": "Download CV",
     "btn_en": "Download CV (English)",
     "format": "PDF Format"
   },
   "footer": {
     "made": "Designed & built by",
-    "name": "Abdullah Hosny",
+    "name": "Islam Hamdy",
     "rights": "All rights reserved.",
+    "credit": "Portfolio template created by Abdullah Hosny",
     "links": {
       "about": "About",
       "projects": "Projects",
